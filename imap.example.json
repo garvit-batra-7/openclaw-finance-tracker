@@ -1,0 +1,6 @@
+{
+  "host": "imap.gmail.com",
+  "email": "you@example.com",
+  "password": "app-password-here",
+  "folder": "INBOX"
+}

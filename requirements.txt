@@ -1,0 +1,6 @@
+mcp>=1.30,<2
+openpyxl>=3.1,<4
+tzdata
+# Only for "gmail" (Google sign-in); "imap" does not need these
+google-api-python-client>=2.200,<3
+google-auth-oauthlib>=1.6,<2

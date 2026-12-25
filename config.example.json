@@ -1,0 +1,7 @@
+{
+  "owner": "Your Name",
+  "mailboxes": ["imap"],
+  "account_names": {
+    "XX1234": "Salary account"
+  }
+}

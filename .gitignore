@@ -1,0 +1,18 @@
+# Your own settings, sign-ins and data. Never commit these.
+config.json
+credentials/
+data/
+reports/
+*.xlsx
+*.csv
+*.db
+*.db-*
+*.sqlite*
+*token*.json
+
+# Made by the tools
+*.log
+.venv/
+node_modules/
+__pycache__/
+*.py[cod]
